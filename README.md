@@ -21,10 +21,10 @@ A Discounted Cash Flow (DCF) stock valuation tool built from scratch in **Excel*
 ## Results (Live Data as of December 2026)
 
 | Ticker | WACC | DCF Value | Market Price | TV % of EV | Implied Growth | MC Median | Prob. Undervalued |
-|--------|------|-----------|--------------|------------|----------------|-----------|-------------------|
-| **PEP** | 5.30% | $205.34 | $141.93 | 87.72% | -2.72% | $204.39 | 89.1% |
+|---|---|---|---|---|---|---|---|
+| **PEP** | 4.95% | $222.16 | $141.93 | 89.13% | -4.05% | $218.87 | 91.0% |
 | **KO** | 5.37% | $41.10 | $94.07 | 87.44% | +21.70% | $40.66 | 2.1% |
-| **AAPL** | 9.48% | $144.06 | $345.67 | 72.56% | +25.82% | $144.25 | 0.0% |
+| **AAPL** | 9.48% | $144.06 | $345.67 | 72.56% | +25.82% | $143.98 | 0.0% |
 
 *Note: DCF intrinsic values are highly sensitive to WACC and terminal growth assumptions.*
 
