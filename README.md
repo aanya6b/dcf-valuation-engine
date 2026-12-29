@@ -33,8 +33,8 @@ A Discounted Cash Flow (DCF) stock valuation tool built from scratch in **Excel*
 
 ## Key Insights & Limitations
 
-1. **Terminal Value Dominance**: Terminal value accounts for **72%–88%** of enterprise value across these stocks. This means the valuation is heavily driven by the long-term growth assumption rather than the 5-year projection.
-2. **WACC Sensitivity**: For PepsiCo, assuming a 7% discount rate yielded $116.57/share, while the CAPM-derived 5.30% WACC yielded $205.34/share — a 76% swing from a single assumption change.
+1. **Terminal Value Dominance**: Terminal value accounts for **72.6%–89.1%** of enterprise value across these stocks. This means the valuation is heavily driven by the long-term growth assumption rather than the 5-year projection.
+2. **WACC Sensitivity**: For PepsiCo, assuming a 7% discount rate yielded $116.57/share, while the CAPM-derived 4.95% WACC yielded $222.16/share — a 91% swing from a single assumption change.
 3. **Reverse DCF Sanity Check**: At market prices, Coca-Cola and Apple imply 5-year FCF growth rates of ~22% and ~26% respectively under their calculated WACCs, highlighting how much optimism is priced into mature/tech stocks.
 4. **Data Cleaning**: Live financial APIs often return `nan` or missing fields (Apple had `nan` for interest expense). The tool includes defensive checks to handle these gracefully.
 5. **Philosophy**: A DCF is a framework for organizing assumptions and thinking about value, not an oracle for predicting stock prices.
