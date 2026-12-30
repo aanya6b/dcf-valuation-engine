@@ -18,6 +18,14 @@ A Discounted Cash Flow (DCF) stock valuation tool built from scratch in **Excel*
 
 ---
 
+## Model Evolution (v1 → v2 → v3)
+- **v1 (pepsico_dcf_v1.py):** Hardcoded PepsiCo to verify Excel math ($116.57 at 7% WACC / 4% growth). Limitation: no reusability.
+- **v2 (dcf_tool_v2.py):** Reusable `dcf()` function with interactive input and sanity check. Limitation: manually chosen 7% discount rate, manual data entry.
+- **v3 (dcf_valuation_engine_v3.ipynb):** Live `yfinance` data, CAPM-WACC, 5×5 sensitivity, bisection reverse DCF, 10,000-run Monte Carlo, and `nan`/invalid-ticker guards.
+
+**Assumption Check:** PepsiCo's 5-year historical FCF CAGR is **11.04%**. Using 4% in the base case is deliberately conservative to avoid extrapolating a post-pandemic surge forever.
+
+
 ## Results (Live Data as of December 2026)
 
 | Ticker | WACC | DCF Value | Market Price | TV % of EV | Implied Growth | MC Median | Prob. Undervalued |
@@ -35,7 +43,7 @@ A Discounted Cash Flow (DCF) stock valuation tool built from scratch in **Excel*
 
 1. **Terminal Value Dominance**: Terminal value accounts for **72.6%–89.1%** of enterprise value across these stocks. This means the valuation is heavily driven by the long-term growth assumption rather than the 5-year projection.
 2. **WACC Sensitivity**: For PepsiCo, assuming a 7% discount rate yielded $116.57/share, while the CAPM-derived 4.95% WACC yielded $222.16/share — a 91% swing from a single assumption change.
-3. **Reverse DCF Sanity Check**: At market prices, Coca-Cola and Apple imply 5-year FCF growth rates of ~22% and ~26% respectively under their calculated WACCs, highlighting how much optimism is priced into mature/tech stocks.
+3. **Reverse DCF Sanity Check**: At current prices, Apple implies ~26% 5-year FCF growth under its 9.48% WACC — far above a flat 4% assumption. (Coca-Cola was excluded due to the fairlife acquisition and stale trailing FCF data.)
 4. **Data Cleaning**: Live financial APIs often return `nan` or missing fields (Apple had `nan` for interest expense). The tool includes defensive checks to handle these gracefully.
 5. **Philosophy**: A DCF is a framework for organizing assumptions and thinking about value, not an oracle for predicting stock prices.
 
