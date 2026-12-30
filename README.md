@@ -45,7 +45,7 @@ A Discounted Cash Flow (DCF) stock valuation tool built from scratch in **Excel*
 
 - `PepsiCo_DCF_Model.xlsx` — The original Excel DCF model with sensitivity table and sanity checks
 - `DCF_Valuation_Engine_v3.ipynb` — Full universal Python engine (built in Google Colab)
-- `screenshots/` — Outputs and Monte Carlo histograms for PEP, KO, and AAPL
+- Outputs and Monte Carlo histograms for PEP and AAPL
 - `v1/v2` Python scripts — Early iterations (hardcoded PepsiCo & interactive CLI)
 
 ---
